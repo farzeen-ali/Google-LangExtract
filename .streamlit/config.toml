@@ -1,0 +1,20 @@
+# Sleek, minimalist dark theme for the audit dashboard.
+[theme]
+base = "dark"
+primaryColor = "#5B8DEF"
+backgroundColor = "#0B0F17"
+secondaryBackgroundColor = "#121826"
+textColor = "#E6E9EF"
+font = "sans serif"
+
+[server]
+# Keep uploads bounded; contracts and discharge summaries are small.
+maxUploadSize = 25
+runOnSave = false
+
+[client]
+# Hide developer-only toolbar items (e.g. "Deploy") for a cleaner UI.
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

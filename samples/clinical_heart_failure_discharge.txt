@@ -1,0 +1,62 @@
+ST. ALDRIC REGIONAL MEDICAL CENTER
+Department of Cardiology - Inpatient Discharge Summary
+(Fictional record for demonstration purposes only)
+
+Patient Name: Harold J. Whitcombe
+MRN: 00731845          DOB: 04/22/1951 (73 y/o male)
+Attending Physician: Dr. Priya Raman, MD (Cardiology)
+Primary Care Physician: Dr. Samuel Okafor, MD
+Date of Admission: 09/14/2024
+Date of Discharge: 09/19/2024
+Discharge Disposition: Home with home health nursing (Brightpath Home Health)
+
+REASON FOR ADMISSION
+Mr. Whitcombe presented to the emergency department with 5 days of progressive
+dyspnea on exertion, orthopnea requiring three pillows, and 4.5 kg weight gain.
+BNP on arrival was 1,840 pg/mL. Chest X-ray showed bilateral pleural effusions
+and pulmonary vascular congestion.
+
+DIAGNOSES
+Principal Diagnosis: Acute on chronic heart failure with reduced ejection fraction (HFrEF), LVEF 30%.
+Secondary Diagnoses:
+1. Paroxysmal atrial fibrillation, rate controlled.
+2. Chronic kidney disease stage 3a (baseline creatinine 1.4 mg/dL).
+3. Type 2 diabetes mellitus, HbA1c 7.6%.
+4. Hyperkalemia (K 5.6 mmol/L on hospital day 3), resolved.
+
+HOSPITAL COURSE
+The patient was diuresed with IV furosemide 40 mg twice daily with net negative
+fluid balance of 6.2 L. Transthoracic echocardiogram on 09/15/2024 confirmed LVEF
+30% with moderate functional mitral regurgitation. Spironolactone was held on
+hospital day 3 due to hyperkalemia and was NOT restarted. Potassium normalized to
+4.6 mmol/L after holding spironolactone. Discharge weight: 81.3 kg (dry weight).
+
+DISCHARGE MEDICATIONS
+1. Furosemide 40 mg PO once daily (changed from 20 mg daily).
+2. Sacubitril-valsartan 24/26 mg PO twice daily (new).
+3. Metoprolol succinate 50 mg PO once daily (continued).
+4. Apixaban 5 mg PO twice daily (continued) for stroke prevention in atrial fibrillation.
+5. Empagliflozin 10 mg PO once daily (new).
+6. Metformin 500 mg PO twice daily (continued).
+STOPPED: Spironolactone 25 mg daily - discontinued due to hyperkalemia.
+STOPPED: Lisinopril 10 mg daily - discontinued; do not take with sacubitril-valsartan.
+
+ALLERGIES
+Penicillin (anaphylaxis). Iodinated contrast (urticaria).
+
+SAFETY WARNINGS
+- Do NOT take lisinopril within 36 hours of sacubitril-valsartan due to risk of angioedema.
+- Apixaban increases bleeding risk; avoid NSAIDs such as ibuprofen and naproxen.
+- High fall risk: patient reported dizziness on standing; rise slowly.
+- Weigh daily each morning. Call the heart failure clinic if weight increases more than 1 kg in a day or 2 kg in a week.
+
+FOLLOW-UP
+- Basic metabolic panel (potassium and creatinine) on 09/23/2024.
+- Heart Failure Clinic with Dr. Priya Raman on 09/26/2024 at 10:30 AM.
+- Primary care visit with Dr. Samuel Okafor on 10/03/2024.
+
+RETURN PRECAUTIONS
+Return to the emergency department immediately for chest pain, fainting,
+shortness of breath at rest, swelling of the lips or tongue, or black stools.
+
+Electronically signed: Dr. Priya Raman, MD - 09/19/2024 16:42

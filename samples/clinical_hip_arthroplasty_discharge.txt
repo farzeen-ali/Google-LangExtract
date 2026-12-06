@@ -1,0 +1,59 @@
+LAKESHORE ORTHOPEDIC & SPINE HOSPITAL
+Orthopedic Surgery Discharge Summary
+(Fictional record for demonstration purposes only)
+
+Patient: Eleanor V. Castellano
+MRN: 55190327          DOB: 11/08/1957 (66 y/o female)
+Surgeon: Dr. Marcus Feld, MD (Orthopedic Surgery)
+Hospitalist: Dr. Hannah Liu, DO
+Admission Date: 03/11/2024
+Procedure Date: 03/11/2024
+Discharge Date: 03/14/2024
+Discharge To: Willow Creek Rehabilitation Center (subacute rehab)
+
+PROCEDURE
+Elective right total hip arthroplasty (posterior approach) under spinal anesthesia.
+Estimated blood loss 350 mL. No intraoperative complications.
+
+DIAGNOSES
+Principal: Severe primary osteoarthritis of the right hip.
+Secondary:
+- Postoperative acute blood loss anemia (hemoglobin 8.9 g/dL on POD 1, 9.4 g/dL at discharge).
+- Essential hypertension, controlled.
+- Obstructive sleep apnea on CPAP.
+- History of left lower extremity deep vein thrombosis (2019).
+
+HOSPITAL COURSE
+The patient tolerated surgery well and mobilized with physical therapy on POD 0.
+Pain was controlled with a multimodal regimen. Given prior DVT, extended
+thromboprophylaxis was chosen. Postoperative urinary retention resolved after one
+straight catheterization. Incision is clean, dry and intact with an aquacel dressing.
+
+DISCHARGE MEDICATIONS
+1. Enoxaparin 40 mg subcutaneous once daily for 28 days (new) - last dose 04/08/2024.
+2. Acetaminophen 1,000 mg PO every 8 hours (new).
+3. Oxycodone 5 mg PO every 6 hours as needed for severe pain, maximum 4 doses per day (new).
+4. Senna-docusate 8.6/50 mg PO twice daily while taking oxycodone (new).
+5. Amlodipine 5 mg PO once daily (continued).
+6. Ferrous sulfate 325 mg PO once daily (new) for anemia.
+HELD: Meloxicam 15 mg daily - hold until cleared by surgeon (bleeding risk with enoxaparin).
+
+ALLERGIES
+Sulfonamide antibiotics (rash). Latex (contact dermatitis).
+
+PRECAUTIONS AND RISK WARNINGS
+- Posterior hip precautions for 6 weeks: no hip flexion beyond 90 degrees, no crossing legs, no internal rotation.
+- Fall risk: use a front-wheeled walker at all times.
+- Oxycodone may cause sedation and respiratory depression; use CPAP with all sleep and do not combine with alcohol or sleep aids.
+- Enoxaparin increases bleeding risk; report blood in urine or stool.
+
+FOLLOW-UP
+- Staple removal and wound check at Willow Creek on 03/25/2024.
+- Postoperative visit with Dr. Marcus Feld on 04/22/2024.
+- Repeat CBC on 03/18/2024 to monitor hemoglobin.
+
+RETURN TO ED IF
+Calf pain or swelling, sudden shortness of breath, fever above 101 F, wound
+drainage or redness, or a sudden inability to bear weight on the right leg.
+
+Dictated by Dr. Hannah Liu, DO - 03/14/2024

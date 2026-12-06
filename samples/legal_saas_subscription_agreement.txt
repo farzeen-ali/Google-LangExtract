@@ -1,0 +1,68 @@
+MASTER SUBSCRIPTION AGREEMENT
+(Fictional agreement for demonstration purposes only)
+
+This Master Subscription Agreement (the "Agreement") is made effective as of
+January 15, 2025 (the "Effective Date") by and between Veridian Cloud Solutions,
+Inc., a Delaware corporation ("Vendor"), and Ashford & Pike Logistics Ltd., a
+company organized under the laws of Ontario ("Customer").
+
+1. SUBSCRIPTION AND TERM
+1.1 Vendor grants Customer a non-exclusive, non-transferable right to access the
+RouteIQ platform for up to 250 named users.
+1.2 The Initial Term begins on the Effective Date and ends on January 14, 2028.
+1.3 This Agreement renews automatically for successive twelve (12) month renewal
+terms unless either party gives written notice of non-renewal at least ninety (90)
+days before the end of the then-current term.
+
+2. FEES AND PAYMENT
+2.1 Customer shall pay an annual subscription fee of USD $186,000, invoiced annually
+in advance on each anniversary of the Effective Date.
+2.2 A one-time implementation fee of USD $24,500 is due on or before February 14, 2025.
+2.3 Invoices are payable within thirty (30) days. Overdue amounts bear interest at
+the lesser of 1.5% per month or the maximum rate permitted by law.
+2.4 Vendor may increase fees for any renewal term by up to 9% upon sixty (60) days'
+prior written notice.
+
+3. SERVICE LEVELS
+3.1 Vendor will make the platform available 99.9% of each calendar month.
+3.2 If availability falls below 99.9%, Customer will receive a service credit of 5% of
+the monthly fee for each 0.5% shortfall, capped at 25% of the monthly fee. Service
+credits are Customer's sole and exclusive remedy for unavailability.
+
+4. CONFIDENTIALITY AND DATA
+4.1 Each party shall protect the other party's Confidential Information using at least
+reasonable care and shall not disclose it to third parties except as permitted herein.
+4.2 Confidentiality obligations survive for five (5) years after termination.
+4.3 Vendor may use aggregated and de-identified Customer Data to improve its services.
+
+5. INDEMNIFICATION
+5.1 Customer shall defend, indemnify and hold harmless Vendor from any and all claims
+arising out of Customer Data or Customer's use of the platform, without limitation.
+5.2 Vendor shall defend Customer against third-party claims that the platform infringes
+a United States patent or copyright.
+
+6. LIMITATION OF LIABILITY
+6.1 Except for Customer's payment and indemnification obligations, each party's total
+liability shall not exceed the fees paid by Customer in the twelve (12) months preceding
+the claim.
+6.2 In no event shall Vendor be liable for lost profits or consequential damages.
+
+7. TERMINATION
+7.1 Either party may terminate this Agreement for material breach if the breach remains
+uncured ten (10) days after written notice.
+7.2 Customer may not terminate for convenience during the Initial Term. Upon early
+termination by Customer, all remaining fees for the Initial Term become immediately due.
+
+8. GOVERNING LAW AND DISPUTES
+8.1 This Agreement is governed by the laws of the State of Delaware.
+8.2 Any dispute shall be resolved by binding arbitration in Wilmington, Delaware under
+the rules of the American Arbitration Association.
+
+9. MISCELLANEOUS
+9.1 Vendor may amend the Acceptable Use Policy at any time by posting an updated
+version on its website.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+Veridian Cloud Solutions, Inc.          Ashford & Pike Logistics Ltd.
+By: Daniel Morrow, Chief Revenue Officer  By: Grace Ilunga, Chief Financial Officer

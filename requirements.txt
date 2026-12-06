@@ -1,0 +1,14 @@
+# Core extraction engine (Google LangExtract) with OpenAI provider support
+langextract[openai]>=1.7.2
+openai>=1.0.0
+
+# Web interface
+streamlit>=1.50.0
+pandas>=2.0.0
+
+# Secure configuration (.env loading)
+python-dotenv>=1.0.0
+
+# Document parsing for uploads
+pypdf>=5.0.0
+python-docx>=1.1.0
